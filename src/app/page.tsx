@@ -14,11 +14,13 @@ import { Features } from "@/components/sections/Features";
 import { LampGlow } from "@/components/ui/lamp";
 import { CinematicFooter } from "@/components/ui/motion-footer";
 import { ScriptDoCashflow } from "@/components/ui/ScriptDoCashflow";
+import { MobileToPlans } from "@/components/ui/MobileToPlans";
 
 export default function Page() {
   return (
     <main className="relative">
       <ScriptDoCashflow />
+      <MobileToPlans />
       <Nav />
       <Hero />
       <Pillars />
